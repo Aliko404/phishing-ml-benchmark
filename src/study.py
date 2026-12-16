@@ -330,6 +330,8 @@ def main():
     trained = evaluate(x, y, train, test, grid, pre, out, rng)
     measure(x, train, trained, pre, grid, out, rng)
     intervals(out)
+    from .figures import generate
+    generate(out, out / "figures")
     print(pd.read_csv(out / "holdout.csv")[["model", "rep", "f1", "acc", "recall"]])
     print("Saved results to", out)
 

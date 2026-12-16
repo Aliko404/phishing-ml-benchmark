@@ -14,6 +14,8 @@ python -m unittest discover -s tests -v
 ./run_dataset.sh
 ```
 
+Each run builds the paper figures (budget, frontier and scale) as vector PDFs plus the validation table in `figures/` inside the run directory. To reproduce the paper using the archived timings, run `python -m src.figures` and copy the four files from `results/figures/` to the LaTeX source folder. Fresh timings vary with host load.
+
 The default output is `results/study/`. Each execution needs an empty destination. To repeat with fewer training workers, run `./run_dataset.sh --workers 2 --output results/second`. The equivalent Python entry point is `python -m src.main`. The included input is checked against its SHA-256 manifest before training.
 
 For Docker, run `docker build -t phishing-benchmark .` followed by `docker run --rm -v "$PWD/results:/app/results" phishing-benchmark`. Use a fresh output directory if you already ran the native version.
