@@ -21,3 +21,7 @@ data/raw/*
 # Notebook sample-only preview artifacts
 data/processed/sample_metrics_summary.csv
 reports/figures/sample_preview/
+
+# Pinned, checksum-verified public UCI input for offline runs
+!data/external/uci327_phishing_websites.csv
+.github/workflows/checks.yml

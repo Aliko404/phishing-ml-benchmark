@@ -1,0 +1,9 @@
+{
+  "rows": 11055,
+  "distinct": 5785,
+  "conflicting": 64,
+  "overlap_rows": 2041,
+  "train": 4004,
+  "test": 1717,
+  "test_positive": 887
+}

@@ -1,0 +1,11 @@
+{
+  "cpu": "Intel(R) Core(TM) i5-1035G1 CPU @ 1.00GHz",
+  "cores": 8,
+  "ram": "MemTotal:        7871924 kB",
+  "os": "Linux-6.12.115+deb13.1-amd64-x86_64-with-glibc2.41",
+  "python": "3.13.5",
+  "sklearn": "1.8.0",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "sha256": "7f2a945b8e8293a80313ed3ea1a690901c3cabfd1a4b969c6ec31824e1d5eefe"
+}
