@@ -59,6 +59,6 @@ The forest had the highest mean validation F1 (0.9627). On the reserved 1,717 pa
 
 ## Data and compatibility
 
-R. Mohammad, F. Thabtah and L. McCluskey, [Phishing Websites, UCI 327](https://doi.org/10.24432/C51W2X), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The CSV uses normalized headers and maps −1 to phishing (1) and +1 to legitimate (0). See the [provenance manifest](data/external/uci327_provenance.json).
+R. Mohammad and L. McCluskey, [Phishing Websites, UCI 327](https://doi.org/10.24432/C51W2X), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The CSV uses normalized headers and maps −1 to phishing (1) and +1 to legitimate (0). See the [provenance manifest](data/external/uci327_provenance.json).
 
 The historical paper, notebook, methodology card, earlier figures and results.csv describe the original row-level split or two-model telemetry. They are retained for comparison. Install `requirements.txt` for those tools. The previous commands remain available through `python -m src.main --config configs/config.yaml` and `./run_legacy_telemetry.sh`. The revised study uses the fixed protocol in [src/study.py](src/study.py).
